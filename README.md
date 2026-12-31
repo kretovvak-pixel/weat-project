@@ -4,7 +4,7 @@
 
 ## Как запустить
 
-**В Google Colab** скачайте [WEAT_GloVe.ipynb](WEAT_GloVe.ipynb), загрузите его в [Colab](https://colab.research.google.com/) и выберите «Среда выполнения» → «Выполнить все». В ноутбук встроены 79 векторов GloVe 6B размерности 50. GPU и отдельная загрузка модели не нужны.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kretovvak-pixel/weat-project/blob/main/WEAT_GloVe.ipynb)
 
 **Локально** откройте терминал в папке проекта. В отдельном окружении Python (проверено на Python 3.14) выполните
 
