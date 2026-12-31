@@ -4,9 +4,9 @@
 
 ## Как запустить
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kretovvak-pixel/weat-project/blob/main/WEAT_GloVe.ipynb)
+[![Открыть в Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kretovvak-pixel/weat-project/blob/main/WEAT_GloVe.ipynb)
 
-**Локально** откройте терминал в папке проекта. В отдельном окружении Python (проверено на Python 3.14) выполните
+**Локально:** откройте терминал в папке проекта. В отдельном окружении Python (проверено на Python 3.14) выполните
 
 ```bash
 python -m pip install -r requirements.txt
